@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avengers Assemble | Registration</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
+body{background:#000;color:#fff;background-image:radial-gradient(circle at top,#400000,#000 70%)}
+header{background:linear-gradient(90deg,#8b0000,#ff0000,#8b0000);padding:20px;text-align:center;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px red}
+header h1{font-size:36px;letter-spacing:3px;text-shadow:2px 2px 10px #000}
+header h1 span{color:#ffcc00}
+nav{margin-top:10px}
+nav a{color:#fff;text-decoration:none;margin:0 15px;font-weight:bold}
+nav a:hover{color:#ffcc00}
+marquee{background:#ffcc00;color:#000;font-weight:bold;padding:8px}
+
+.hero{text-align:center;padding:25px 15px}
+.hero h2{color:#ffcc00;font-size:28px;margin-bottom:15px}
+.hero iframe{width:95%;max-width:800px;height:450px;border:4px solid #ffcc00;border-radius:15px;box-shadow:0 0 30px red}
+@media(max-width:600px){.hero iframe{height:250px}header h1{font-size:24px}}
+
+.heroes{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;padding:20px}
+.card{background:#111;border:2px solid #333;width:160px;border-radius:12px;overflow:hidden;text-align:center;transition:0.3s}
+.card:hover{transform:translateY(-8px);border-color:red;box-shadow:0 10px 25px red}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{padding:10px 5px 2px;color:#ffcc00}
+.card p{font-size:12px;color:#aaa;padding-bottom:12px}
+
+main{display:flex;justify-content:center;padding:20px}
+.form-box{background:#111;width:100%;max-width:600px;padding:30px;border-radius:18px;border:2px solid red;box-shadow:0 0 35px rgba(255,0,0,0.6)}
+.form-box h2{text-align:center;color:#ffcc00;font-size:26px}
+.form-box>p{text-align:center;color:#aaa;font-size:13px;margin:8px 0 20px}
+label{font-weight:bold;font-size:14px;color:#ffcc00}
+input,select,textarea{width:100%;padding:12px;margin:6px 0 16px;border-radius:8px;border:1px solid #444;background:#1e1e1e;color:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid red}
+.row{display:flex;gap:15px}.row>div{flex:1}
+.radio-group input,.check-group input{width:auto;margin-right:6px}
+.radio-group label,.check-group label{color:#fff;font-weight:normal;margin-right:15px}
+.audio-box{background:#1a0000;border:1px dashed red;padding:15px;border-radius:12px;text-align:center;margin:15px 0}
+.audio-box audio{width:100%;margin-top:10px}
+.btn{display:flex;gap:12px}
+input[type=submit]{background:linear-gradient(90deg,#b80000,#ff0000);font-weight:bold;font-size:17px;cursor:pointer;border:none}
+input[type=reset]{background:#333;font-weight:bold;cursor:pointer;border:none}
+footer{background:#0a0a0a;text-align:center;padding:20px;color:#888;margin-top:20px;border-top:2px solid red}
+footer a{color:#ffcc00;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>AVENGERS <span>ASSEMBLE</span></h1>
+<nav><a href="#">Home</a><a href="#heroes">Heroes</a><a href="#register">Register</a><a href="#">Contact</a></nav>
+</header>
+<marquee>⚡ AVENGERS REGISTRATION OPEN - JOIN EARTH'S MIGHTIEST HEROES ⚡</marquee>
+
+<!-- BETTER VIDEO 1 - YOUR VIDEO -->
+
+
+<!-- BETTER VIDEO 2 - ENDGAME TRAILER -->
+<section class="hero">
+<h2>🔥 Avengers Endgame Trailer</h2>
+<iframe src="https://www.youtube.com/embed/TcMBFSGVi1c" title="Avengers Endgame Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</section>
+
+<!-- HERO CARDS -->
+<h2 id="heroes" style="text-align:center;color:#ffcc00;font-size:28px">Choose Your Hero</h2>
+<section class="heroes">
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/4/47/Iron_Man_%28circa_2018%29.png"><h3>Iron Man</h3><p>Genius • Tech Suit</p></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/9/91/CaptainAmerica109.jpg"><h3>Captain America</h3><p>Shield • Leader</p></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/3/3c/Thor_by_Olivier_Coipel.png"><h3>Thor</h3><p>God of Thunder</p></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/5/59/Hulk_%28circa_2019%29.png"><h3>Hulk</h3><p>Super Strength</p></div>
+</section>
+
+<main id="register">
+<div class="form-box">
+<h2>🦸 HERO REGISTRATION FORM</h2>
+<p>Fill all details to join Avengers Team</p>
+
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Tony Stark" required>
+
+<div class="row">
+<div><label>Email</label><input type="email" placeholder="hero@avengers.com" required></div>
+<div><label>Password</label><input type="password" placeholder="********" required></div>
+</div>
+
+<div class="row">
+<div><label>Age</label><input type="number" placeholder="25"></div>
+<div><label>Phone</label><input type="tel" placeholder="9876543210"></div>
+</div>
+
+<div class="row">
+<div><label>Date of Birth</label><input type="date"></div>
+<div><label>Joining Time</label><input type="time"></div>
+</div>
+
+<label>Gender</label><br><br>
+<div class="radio-group">
+<input type="radio" name="gender"><label>Male</label>
+<input type="radio" name="gender"><label>Female</label>
+<input type="radio" name="gender"><label>Other</label>
+</div><br>
+
+<label>Choose Your Hero</label>
+<select><option>Select Hero</option><option>Iron Man</option><option>Captain America</option><option>Thor</option><option>Hulk</option><option>Black Widow</option><option>Spider-Man</option><option>Doctor Strange</option><option>Black Panther</option></select>
+
+<label>Your Powers</label><br><br>
+<div class="check-group">
+<input type="checkbox"><label>Fly</label>
+<input type="checkbox"><label>Strength</label>
+<input type="checkbox"><label>Speed</label>
+<input type="checkbox"><label>Invisible</label>
+</div><br>
+
+<div class="row">
+<div><label>Suit Color</label><input type="color" value="#ff0000"></div>
+<div><label>Power Level</label><input type="range" min="0" max="100" value="80"></div>
+</div>
+
+<label>Upload Your Photo</label>
+<input type="file" accept="image/*">
+
+<label>Why Join Avengers?</label>
+<textarea rows="4" placeholder="I want to save the world..."></textarea>
+
+<!-- BETTER AUDIO -->
+<div class="audio-box">
+<label>🎵 Avengers Theme Music - Play Here</label>
+<audio controls loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+<p style="font-size:12px;color:#aaa;margin-top:8px">Click Play ▶️ for Hero Background Music</p>
+</div>
+
+<div class="btn">
+<input type="submit" value="JOIN AVENGERS ⚡">
+<input type="reset" value="RESET">
+</div>
+</form>
+</div>
+</main>
+
+<footer>
+<p>© 2026 Avengers | Made by <b style="color:#fff">Subhash Bandaru</b></p>
+<p><a href="https://github.com/subhash9991">My GitHub</a> | <a href="https://subhash9991.github.io/hospital-appointment/">My Hospital Website</a></p>
+</footer>
+
+</body>
+</html>
